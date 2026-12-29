@@ -1,0 +1,18 @@
+# Configurazione reale e segreti
+/config.toml
+.env
+*.env
+
+# Dati prodotti dal servizio (con / iniziale: tests/dati resta nel repository)
+/dati/
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+/build/
+/dist/

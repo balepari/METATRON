@@ -1,0 +1,20 @@
+# Copia questo file in config.toml e adattalo.
+# Qui non vanno mai token o password.
+# I percorsi relativi partono dalla cartella di questo file.
+
+[rete]
+cidr = "10.1.2.0/23"
+
+[netalertx]
+# Porta da verificare sulla tua installazione (pezzo 4).
+url = "http://10.1.2.11:20212"
+timeout_s = 10
+intervallo_s = 60
+
+[database]
+percorso = "dati/metatron.db"
+
+[log]
+cartella = "dati/log"
+livello = "INFO"        # DEBUG, INFO, WARNING, ERROR
+conservazione_giorni = 90
